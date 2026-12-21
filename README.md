@@ -36,3 +36,4 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 - Dec 19: Project initialization and technology stack setup.
 - Dec 20: Define global styles, typography, and color tokens.
+- Dec 21: Establish dashboard route and layout structure.
