@@ -37,3 +37,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Dec 19: Project initialization and technology stack setup.
 - Dec 20: Define global styles, typography, and color tokens.
 - Dec 21: Establish dashboard route and layout structure.
+- Dec 22: Plan reusable sidebar and topbar components.
