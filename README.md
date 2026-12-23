@@ -38,3 +38,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Dec 20: Define global styles, typography, and color tokens.
 - Dec 21: Establish dashboard route and layout structure.
 - Dec 22: Plan reusable sidebar and topbar components.
+- Dec 23: Define dashboard summary and overview widgets.
